@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1392 752" width="1392" height="752" role="img" aria-label="PaisaMitra bookkeeping screen with voice waveform and reviewable entries">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b120d"/>
+      <stop offset="0.5" stop-color="#101b13"/>
+      <stop offset="1" stop-color="#070a08"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.22" cy="0.18" r="0.7">
+      <stop offset="0" stop-color="#c8ff4d" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#c8ff4d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.86" cy="0.9" r="0.6">
+      <stop offset="0" stop-color="#7dffb2" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#7dffb2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e2ff9b"/>
+      <stop offset="1" stop-color="#9bd92b"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c8ff4d" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#c8ff4d"/>
+      <stop offset="1" stop-color="#7dffb2" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="1392" height="752" fill="url(#bg)"/>
+  <rect width="1392" height="752" fill="url(#glowA)"/>
+  <rect width="1392" height="752" fill="url(#glowB)"/>
+  <g opacity="0.5" stroke="#f2f0e8" stroke-opacity="0.05">
+    <path d="M0 188H1392M0 376H1392M0 564H1392M348 0V752M696 0V752M1044 0V752"/>
+  </g>
+
+  <!-- main phone-like panel -->
+  <g transform="translate(176 86)">
+    <rect x="18" y="26" width="600" height="590" rx="46" fill="#c8ff4d" opacity="0.16" filter="url(#blur)"/>
+    <rect x="0" y="0" width="600" height="590" rx="44" fill="url(#glass)" stroke="#f2f0e8" stroke-opacity="0.16"/>
+    <rect x="26" y="26" width="548" height="538" rx="30" fill="#0a100c" stroke="#f2f0e8" stroke-opacity="0.08"/>
+
+    <!-- header -->
+    <circle cx="74" cy="78" r="20" fill="url(#lime)"/>
+    <text x="74" y="85" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#070a08">₹</text>
+    <text x="110" y="74" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f2f0e8">PaisaMitra</text>
+    <text x="110" y="96" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#a4aca0">Voice-first bookkeeping</text>
+    <rect x="430" y="60" width="118" height="32" rx="16" fill="#c8ff4d" fill-opacity="0.12" stroke="#c8ff4d" stroke-opacity="0.4"/>
+    <circle cx="450" cy="76" r="5" fill="#c8ff4d"/>
+    <text x="464" y="81" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e2ff9b">Telugu / EN</text>
+
+    <!-- voice capture card -->
+    <rect x="46" y="128" width="508" height="152" rx="24" fill="#c8ff4d" fill-opacity="0.07" stroke="#c8ff4d" stroke-opacity="0.28"/>
+    <rect x="68" y="150" width="104" height="26" rx="13" fill="#c8ff4d" fill-opacity="0.16"/>
+    <text x="82" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.4" fill="#c8ff4d">LISTENING</text>
+    <g transform="translate(190 196)" fill="url(#wave)">
+      <rect x="0" y="-6" width="7" height="12" rx="3.5"/>
+      <rect x="16" y="-16" width="7" height="32" rx="3.5"/>
+      <rect x="32" y="-30" width="7" height="60" rx="3.5"/>
+      <rect x="48" y="-46" width="7" height="92" rx="3.5"/>
+      <rect x="64" y="-24" width="7" height="48" rx="3.5"/>
+      <rect x="80" y="-54" width="7" height="108" rx="3.5"/>
+      <rect x="96" y="-36" width="7" height="72" rx="3.5"/>
+      <rect x="112" y="-18" width="7" height="36" rx="3.5"/>
+      <rect x="128" y="-42" width="7" height="84" rx="3.5"/>
+      <rect x="144" y="-28" width="7" height="56" rx="3.5"/>
+      <rect x="160" y="-12" width="7" height="24" rx="3.5"/>
+      <rect x="176" y="-22" width="7" height="44" rx="3.5"/>
+      <rect x="192" y="-8" width="7" height="16" rx="3.5"/>
+    </g>
+    <circle cx="484" cy="196" r="22" fill="url(#lime)"/>
+    <path d="M476 196c0 5 3.5 9 8 9s8-4 8-9" fill="none" stroke="#070a08" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M484 205v6M479 211h10" fill="none" stroke="#070a08" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="70" y="254" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#d4d9d0">“Paid 450 rupees for vegetables today.”</text>
+
+    <!-- draft entry -->
+    <rect x="46" y="302" width="508" height="112" rx="22" fill="#ffffff" fill-opacity="0.04" stroke="#f2f0e8" stroke-opacity="0.12"/>
+    <rect x="66" y="322" width="78" height="24" rx="12" fill="#ffb86b" fill-opacity="0.16"/>
+    <text x="80" y="339" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.2" fill="#ffb86b">DRAFT</text>
+    <text x="66" y="374" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f2f0e8">Vegetables</text>
+    <text x="66" y="398" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#a4aca0">Today · Expense · Cash</text>
+    <text x="534" y="374" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="30" fill="#c8ff4d">₹450</text>
+    <text x="534" y="398" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#727a6f">45,000 paise</text>
+
+    <!-- saved entries -->
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="46" y="430" width="508" height="52" rx="16" fill="#f2f0e8" fill-opacity="0.03"/>
+      <circle cx="76" cy="456" r="12" fill="#7dffb2" fill-opacity="0.18"/>
+      <path d="M71 456l4 4 7-8" fill="none" stroke="#7dffb2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="102" y="461" font-size="15" fill="#e8e6de">Tea stall</text>
+      <text x="534" y="461" text-anchor="end" font-size="15" fill="#a4aca0">₹120</text>
+
+      <rect x="46" y="490" width="508" height="52" rx="16" fill="#f2f0e8" fill-opacity="0.03"/>
+      <circle cx="76" cy="516" r="12" fill="#7dffb2" fill-opacity="0.18"/>
+      <path d="M71 516l4 4 7-8" fill="none" stroke="#7dffb2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="102" y="521" font-size="15" fill="#e8e6de">Auto fare</text>
+      <text x="534" y="521" text-anchor="end" font-size="15" fill="#a4aca0">₹80</text>
+    </g>
+  </g>
+
+  <!-- side summary cards -->
+  <g transform="translate(852 120)">
+    <rect x="12" y="18" width="380" height="236" rx="30" fill="#7dffb2" opacity="0.1" filter="url(#blur)"/>
+    <rect width="380" height="236" rx="28" fill="url(#glass)" stroke="#f2f0e8" stroke-opacity="0.16"/>
+    <text x="32" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#a4aca0">TODAY · SAVED</text>
+    <text x="32" y="120" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="58" fill="#f2f0e8">₹650</text>
+    <text x="32" y="152" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#a4aca0">2 entries confirmed by the owner</text>
+    <g transform="translate(32 184)">
+      <rect width="316" height="10" rx="5" fill="#f2f0e8" fill-opacity="0.08"/>
+      <rect width="196" height="10" rx="5" fill="url(#lime)"/>
+      <rect x="196" y="0" width="74" height="10" rx="5" fill="#7dffb2" fill-opacity="0.8"/>
+    </g>
+  </g>
+
+  <g transform="translate(924 398)">
+    <rect width="308" height="196" rx="28" fill="url(#glass)" stroke="#f2f0e8" stroke-opacity="0.16"/>
+    <text x="28" y="46" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#a4aca0">REVIEW RULE</text>
+    <text x="28" y="92" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" fill="#c8ff4d">You confirm.</text>
+    <text x="28" y="124" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" fill="#f2f0e8">Then it saves.</text>
+    <text x="28" y="160" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a4aca0">No AI entry is posted alone.</text>
+  </g>
+
+  <!-- floating kernels -->
+  <circle cx="806" cy="470" r="26" fill="url(#lime)"/>
+  <text x="806" y="477" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#070a08">₹</text>
+  <circle cx="1206" cy="120" r="12" fill="#c8ff4d" opacity="0.9"/>
+  <circle cx="1236" cy="156" r="6" fill="#f2f0e8" opacity="0.5"/>
+  <circle cx="120" cy="612" r="8" fill="#7dffb2" opacity="0.7"/>
+  <circle cx="1002" cy="668" r="5" fill="#c8ff4d" opacity="0.7"/>
+  <circle cx="1280" cy="640" r="16" fill="#c8ff4d" opacity="0.14" filter="url(#soft)"/>
+</svg>

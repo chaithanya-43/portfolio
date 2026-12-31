@@ -1,164 +1,618 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio - Sarath Sai Chaithanya</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Chaithanya, a full-stack developer building practical web applications with Python, JavaScript and React." />
+    <meta name="theme-color" content="#070a08" />
+    <title>Chaithanya — Full-stack Developer</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="progress-bar" aria-hidden="true"><span id="scroll-progress"></span></div>
 
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
-  
-  <!-- FontAwesome Icons -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#top" aria-label="Chaithanya, back to top">
+        C<span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#contact">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Let's talk
+      </a>
+    </header>
 
-  <!-- AOS CSS -->
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-aura" aria-hidden="true"></div>
 
-  <!-- Custom Styles -->
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
-    body {
-      
-      background: linear-gradient(to right, #e3f2fd, #ffffff);
-    }
-    h2{
-      text-align: center;
-    }
-    .hero {
-      background-color: #0d6efd;
-      color: white;
-      padding: 60px 0;
-      text-align: center;
-      position: relative;
-    }
-    .hero img {
-      border-radius: 50%;
-      width: 150px;
-      height: 150px;
-    }
-    .contact-info {
-        display: flex;
-        justify-content: flex-end;
-        flex-direction: column;
-        align-items: flex-end;
-        position: absolute;
-        top: 20px;
-        right: 20px;
-      }
-      .contact-info p {
-        margin: 0;
-      }
-      @media (max-width: 768px) {
-        .contact-info {
-          position: static;
-          align-items: center;
-          margin-bottom: 1rem;
-        }
-        .hero {
-          padding-top: 20px;
-        }
-      } 
-  </style>
-</head>
-<body>
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-profile="availability">Available for select projects</span>
+            <span class="eyebrow-sep">/</span>
+            <span>2026</span>
+          </p>
 
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
-  <div class="container">
-    <a class="navbar-brand" href="#Home">Home</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarScroll">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item"><a class="nav-link" href="#About">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="#Skills">Skills</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        <li class="nav-item"><a class="nav-link" href="#personal">Personal</a></li>
-      </ul>
-    </div>
-  </div>
-</nav>  
+          <h1 class="hero-title" id="hero-title">
+            <span class="title-line"><span class="title-inner" style="--delay: 0.08s">I build</span></span>
+            <span class="title-line"><span class="title-inner" style="--delay: 0.18s">software that</span></span>
+            <span class="title-line title-line--indent"><span class="title-inner" style="--delay: 0.28s"><em>just</em> works.</span></span>
+          </h1>
 
-<!-- Hero Section -->
-<section id="Home" class="hero">
-  <div class="contact-info ">
-    <p><i class="fas fa-phone"></i> +91 8639056062</p>
-    <p><i class="fas fa-envelope"></i> G.S.SCHAITHANYA@gmail.com</p>
-  </div>
-  <img src="https://via.placeholder.com/150" alt="Profile Photo">
-  <h1 class="mt-3">Sarath Sai Chaithanya Gatta</h1>
-  <p class="lead">Aspiring Web Developer | CME Student</p>
-</section>
+          <p class="hero-intro" data-reveal style="--reveal-delay: 0.55s">
+            I'm <strong data-profile="firstName">Chaithanya</strong>, a <span data-profile="role">full-stack developer</span>. I turn ideas into working web apps, from the database and the API to the screen people use every day.
+          </p>
 
-<!-- About -->
-<section id="About" class="container py-5" data-aos="fade-up">
-  <h2 class="border-bottom pb-2">About</h2>
-  <p>My name is Sarath Sai Chaithanya Gatta. I am 17 years old and I come from Rayavaram. I am currently studying Diploma 3rd year in CME (Computer Engineering) at Aditya Polytechnic Colleges. I can speak both Telugu and English fluently. I have a strong interest in learning new technology and enjoy exploring both practical and theoretical aspects of computer engineering. My goal is to become a skilled web developer and create user-friendly, innovative websites and applications. I believe in discipline, consistency, and continuous self-improvement...</p>
-</section>
+          <div class="hero-actions" data-reveal style="--reveal-delay: 0.68s">
+            <a class="btn btn-primary" href="#work">
+              See my work
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </span>
+            </a>
+            <a class="btn btn-ghost" href="#contact">Start a project</a>
+          </div>
+        </div>
 
-<!-- Skills -->
-<section id="Skills" class="container py-5" data-aos="fade-right">
-  <h2 class="border-bottom pb-2">Skills</h2>
-  <div class="row">
-    <div class="col-md-6">
-      <h5>Hard Skills</h5>
-      <ul>
-        <li>HTML, CSS, JavaScript</li>
-        <li>Bootstrap Framework</li>
-        <li>MySQL</li>
-        <li>Java</li>
-        <li>Python</li>
-      </ul>
-    </div>
-    <div class="col-md-6">
-      <h5>Soft Skills</h5>
-      <ul>
-        <li>Communication</li>
-        <li>Teamwork</li>
-        <li>Time Management</li>
-        <li>Adaptability</li>
-        <li>Self-motivation</li>
-      </ul>
-    </div>
-  </div>
-</section>
+        <div class="hero-stage">
+          <div
+            class="stage"
+            id="stage"
+            tabindex="0"
+            role="group"
+            aria-roledescription="interactive 3D scene"
+            aria-label="Abstract 3D sculpture made of a lime torus knot, a chrome sphere and orbiting rings. Drag, or use the arrow keys, to rotate it."
+            data-reveal
+            style="--reveal-delay: 0.3s"
+          >
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="stage-fallback" aria-hidden="true"><span></span></div>
 
-<!-- Personal Details -->
-<section id="personal" class="container py-5" data-aos="fade-left">
-  <h2 class="border-bottom pb-2">Personal Details</h2>
-  <ul class="list-group">
-    <li class="list-group-item">Name: Sarath Sai Chaithanya Gatta</li>
-    <li class="list-group-item">Father: G.V.S. Narayana</li>
-    <li class="list-group-item">Mother: G Uma Maheswari</li>
-    <li class="list-group-item">DOB: 20 August</li>
-    <li class="list-group-item">Age: 17</li>
-    <li class="list-group-item">Gender: Male</li>
-    <li class="list-group-item">Languages: English, Telugu</li>
-    <li class="list-group-item">Address: Rayavaram, Andhra Pradesh, 533346</li>
-  </ul>
-</section>
+            <div class="stage-label stage-label--top" aria-hidden="true">
+              <span>001</span> Kinetic form
+            </div>
+            <div class="stage-label stage-label--right" aria-hidden="true">
+              <span class="stage-live-dot"></span> WebGL / Live
+            </div>
+            <div class="stage-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h8M5 9l-3 3 3 3M19 9l3 3-3 3" /></svg>
+              <span class="hint-desktop">Drag to rotate · Click a part</span>
+              <span class="hint-touch">Swipe to rotate · Tap a part</span>
+            </div>
 
-<!-- Contact -->
-<section id="contact" class="container py-5" data-aos="fade-up">
-  <h2 class="border-bottom pb-2">Contact</h2>
-  <p><i class="fas fa-envelope"></i> g.s.s.chaithanya@gmail.com<br>
-     <i class="fas fa-phone"></i> +91 8639056062<br>
-     <i class="fas fa-map-marker-alt"></i> Rayavaram, Konaseema District, AP<br>
-     <i class="fab fa-github"></i> <a href="https://github.com/chaitu123522/project1.git">GitHub</a> | <i class="fab fa-linkedin"></i> <a href="#">LinkedIn</a>
-  </p>
-</section>
+            <div class="stage-info" id="stage-info" hidden>
+              <button class="stage-info-close" id="stage-info-close" type="button" aria-label="Close part details">×</button>
+              <p class="stage-info-kicker">Part of the sculpture</p>
+              <h3 id="stage-info-title"></h3>
+              <p id="stage-info-text"></p>
+            </div>
 
-<!-- Footer -->
-<footer class="bg-dark text-white text-center py-3">
-  &copy; 2025 Sarath Sai Chaithanya Portfolio
-</footer>
+            <div class="stage-hotspots" role="group" aria-label="About the parts of the sculpture">
+              <button type="button" data-stage-part="knot" aria-pressed="false">Knot</button>
+              <button type="button" data-stage-part="pearl" aria-pressed="false">Pearl</button>
+              <button type="button" data-stage-part="orbiters" aria-pressed="false">Orbiters</button>
+            </div>
+          </div>
+        </div>
 
-<!-- Bootstrap & AOS JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>AOS.init();</script>
-</body>
+        <div class="hero-foot">
+          <ul class="hero-roles" aria-label="Roles">
+            <li>Full-stack developer</li>
+            <li>Python &amp; JavaScript</li>
+            <li>Problem solver</li>
+          </ul>
+          <a class="scroll-cue" href="#work">
+            <span class="scroll-cue-line" aria-hidden="true"><span></span></span>
+            Scroll to explore
+          </a>
+          <p class="hero-location">
+            Based in <span data-profile="city">India</span><br />
+            Working worldwide
+          </p>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span class="marquee-item">Python</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">JavaScript</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">React</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">FastAPI</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">Flask</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">PostgreSQL</span><span class="marquee-star">✦</span>
+          </div>
+          <div class="marquee-group">
+            <span class="marquee-item">Python</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">JavaScript</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">React</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">FastAPI</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">Flask</span><span class="marquee-star">✦</span>
+            <span class="marquee-item">PostgreSQL</span><span class="marquee-star">✦</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- WORK -->
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="section-head">
+          <div data-reveal>
+            <p class="eyebrow">
+              <span class="eyebrow-star" aria-hidden="true">✦</span>
+              Selected work <span class="eyebrow-sep">/</span> 2025—2026
+            </p>
+            <h2 class="section-title" id="work-title">Things I've <em>built.</em></h2>
+          </div>
+          <p class="section-note" data-reveal style="--reveal-delay: 0.12s">
+            Projects from my GitHub. Open any project to see the problem, how I built it, and what it does.
+          </p>
+        </div>
+
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <!-- SKILLS UNIVERSE -->
+      <section class="skills" id="skills" aria-labelledby="skills-title">
+        <div class="section-head">
+          <div data-reveal>
+            <p class="eyebrow">
+              <span class="eyebrow-star" aria-hidden="true">✦</span>
+              Skills <span class="eyebrow-sep">/</span> A small universe
+            </p>
+            <h2 class="section-title" id="skills-title">The tools I <em>orbit.</em></h2>
+          </div>
+          <p class="section-note" data-reveal style="--reveal-delay: 0.12s">
+            Six groups of tools that show up in my projects. Drag the field to turn it. Click a node to see what I use it for, and where.
+          </p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-stage-wrap" data-reveal>
+            <div
+              class="skills-stage"
+              id="skills-stage"
+              role="img"
+              aria-label="3D skills universe: a lime core with six nodes for Languages, Frontend, Backend, Data, Tools and Integrations, joined by lines and moving pulses."
+            >
+              <canvas id="skills-canvas" aria-hidden="true"></canvas>
+              <div class="skills-tooltip" id="skills-tooltip" hidden></div>
+            </div>
+            <p class="skills-hint">
+              <span class="hint-desktop">Drag to turn · Click a node to inspect it</span>
+              <span class="hint-touch">Swipe to turn · Tap a node to inspect it</span>
+            </p>
+          </div>
+
+          <aside class="skills-panel" id="skills-panel" aria-label="Skill group details">
+            <p class="skills-panel-empty" id="skills-panel-empty">
+              Pick a node to see the tools inside it and the projects where they were used.
+            </p>
+            <div class="skills-panel-body" id="skills-panel-body" hidden>
+              <p class="skills-panel-kicker" id="skills-panel-kicker"></p>
+              <h3 id="skills-panel-title"></h3>
+              <p class="skills-panel-desc" id="skills-panel-desc"></p>
+              <ul class="skills-tools" id="skills-tools"></ul>
+              <div class="skills-related" id="skills-related"></div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="skills-tabs" id="skills-tabs" role="group" aria-label="Choose a skill group"></div>
+
+        <ul class="skills-static" aria-label="Skill groups">
+          <li><strong>Languages</strong> Python, JavaScript, SQL, HTML, CSS</li>
+          <li><strong>Frontend</strong> React, Vite, responsive CSS, Tesseract.js</li>
+          <li><strong>Backend</strong> FastAPI, Flask, REST APIs, JWT + Argon2id</li>
+          <li><strong>Data</strong> PostgreSQL, SQLite, SQLAlchemy 2.0, Alembic</li>
+          <li><strong>Tools</strong> Git, GitHub, Pytest, Playwright, PowerShell</li>
+          <li><strong>Integrations</strong> Sarvam AI, local OCR, SMTP + OTP, Ed25519 + SHA-256</li>
+        </ul>
+      </section>
+
+      <!-- JOURNEY -->
+      <section class="journey" id="journey" aria-labelledby="journey-title">
+        <div class="section-head">
+          <div data-reveal>
+            <p class="eyebrow">
+              <span class="eyebrow-star" aria-hidden="true">✦</span>
+              Journey <span class="eyebrow-sep">/</span> How I got here
+            </p>
+            <h2 class="section-title" id="journey-title">Built step by <em>step.</em></h2>
+          </div>
+          <p class="section-note" data-reveal style="--reveal-delay: 0.12s">
+            The projects that shaped how I work, from first build to team hackathons. Each step added a new skill.
+          </p>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <span class="timeline-rail" aria-hidden="true"><span class="timeline-progress" id="timeline-progress"></span></span>
+          <ol class="timeline-list" id="journey-list"></ol>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="about-head" data-reveal>
+            <p class="eyebrow">
+              <span class="eyebrow-star" aria-hidden="true">✦</span>
+              About me <span class="eyebrow-sep">/</span> The person behind the code
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-lead" data-reveal>
+              <h2 class="about-title" id="about-title">A developer's precision. <em>A builder's mindset.</em></h2>
+
+              <div class="about-profile">
+                <div class="about-avatar" aria-hidden="true">C</div>
+                <div class="about-profile-text">
+                  <p class="about-name" data-profile="name">Chaithanya</p>
+                  <p class="about-role" data-profile="title">Full-stack developer</p>
+                </div>
+                <span class="about-status">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  Open to work
+                </span>
+              </div>
+            </div>
+
+            <div class="about-copy" data-reveal style="--reveal-delay: 0.12s">
+              <p class="about-intro">
+                I turn messy problems into software that people can use.
+              </p>
+              <p>
+                I build full-stack web applications with Python and JavaScript. My recent work includes FINTRACE, a platform for financial fraud recovery, and PriceLens, a tool that compares product prices from public pages. I work across the database, the API, and the interface.
+              </p>
+              <p>
+                I learn by building. I have worked in a team on FINTRACE Phase 2 and joined hackathons. I care about clean data, clear screens, and code that keeps working after launch.
+              </p>
+
+              <div class="stats" aria-label="Career highlights">
+                <div class="stat">
+                  <span class="stat-value">11</span>
+                  <span class="stat-label">Public repositories on GitHub</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-value">4</span>
+                  <span class="stat-label">Core languages: Python, JavaScript, HTML, CSS</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-value">1</span>
+                  <span class="stat-label">Team hackathon build (FINTRACE Phase 2)</span>
+                </div>
+              </div>
+
+              <ul class="toolkit" aria-label="Toolkit">
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Vite</li>
+                <li>FastAPI</li>
+                <li>Flask</li>
+                <li>PostgreSQL</li>
+                <li>HTML &amp; CSS</li>
+                <li>Git</li>
+                <li>REST APIs</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-notes" aria-label="How I work">
+            <article class="about-note" data-reveal>
+              <p class="about-note-kicker">01 / Philosophy</p>
+              <h3>Clear data. Clear screens.</h3>
+              <p>Good software shows its work. I keep rules easy to explain, evidence easy to check, and screens easy to read. If a user cannot see why something happened, the build is not done.</p>
+            </article>
+            <article class="about-note" data-reveal style="--reveal-delay: 0.08s">
+              <p class="about-note-kicker">02 / Approach</p>
+              <h3>Understand. Build. Check.</h3>
+              <p>I start with the real problem, then build from the data up: schema, API, interface. Tests and scripts keep each run repeatable, so a project starts the same way on any machine.</p>
+            </article>
+            <article class="about-note" data-reveal style="--reveal-delay: 0.16s">
+              <p class="about-note-kicker">03 / Teams</p>
+              <h3>Better in a team.</h3>
+              <p>I worked with team VISIONARY CODERS (HWA26) and team 404 NOT FOUND (Sarvam AI Year-End Hackathon). Both builds taught me to share a codebase and ship under a deadline.</p>
+            </article>
+          </div>
+
+          <div class="services" aria-label="What I do">
+            <article class="service" data-reveal>
+              <div class="service-top">
+                <span class="service-num">01</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14" /></svg>
+                </span>
+              </div>
+              <h3>Full-stack web apps</h3>
+              <p>Websites and web apps that work from the database to the screen. Built with Python or JavaScript, and made to stay fast and reliable.</p>
+              <ul class="service-list">
+                <li>FastAPI</li>
+                <li>Flask</li>
+                <li>React</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </article>
+
+            <article class="service" data-reveal style="--reveal-delay: 0.1s">
+              <div class="service-top">
+                <span class="service-num">02</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4l14 7-6 2-2 6L5 4Z" /></svg>
+                </span>
+              </div>
+              <h3>Data &amp; automation</h3>
+              <p>Tools that collect, clean, and compare data from public pages. Scraping, price tracking, CSV and Excel pipelines, and clear charts.</p>
+              <ul class="service-list">
+                <li>Web scraping</li>
+                <li>Data cleaning</li>
+                <li>CSV &amp; Excel</li>
+                <li>Charts</li>
+              </ul>
+            </article>
+
+            <article class="service" data-reveal style="--reveal-delay: 0.2s">
+              <div class="service-top">
+                <span class="service-num">03</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3ZM4 7.5 12 12l8-4.5M12 12v9" /></svg>
+                </span>
+              </div>
+              <h3>Interfaces &amp; UX</h3>
+              <p>Clear screens that work on phone and desktop. Simple flows, useful feedback, and accessible markup.</p>
+              <ul class="service-list">
+                <li>HTML &amp; CSS</li>
+                <li>Responsive design</li>
+                <li>Accessibility</li>
+                <li>Forms &amp; flows</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-inner">
+          <div class="contact-top" data-reveal>
+            <p class="eyebrow">
+              <span class="eyebrow-star" aria-hidden="true">✦</span>
+              Have a project in mind? <span class="eyebrow-sep">/</span> Let's talk
+            </p>
+            <span class="contact-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Open to work
+            </span>
+          </div>
+
+          <h2 class="contact-title" id="contact-title" data-reveal>
+            <span>An idea?</span>
+            <span>Let's give it</span>
+            <em>shape.</em>
+          </h2>
+
+          <div class="contact-bottom" data-reveal style="--reveal-delay: 0.1s">
+            <div>
+              <p class="contact-copy">
+                I'm open to internships, junior developer roles, and freelance work. Tell me what you're building.
+              </p>
+              <a class="contact-email" href="mailto:g.s.s.chaithanya@gmail.com" data-profile-link="email">
+                <span data-profile="email">g.s.s.chaithanya@gmail.com</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+            </div>
+
+            <div class="contact-actions">
+              <a class="contact-button" href="mailto:g.s.s.chaithanya@gmail.com" data-profile-link="email-cta">
+                Start a conversation
+                <span class="contact-button-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                </span>
+              </a>
+              <button class="copy-button" id="copy-email" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                <span aria-live="polite">Copy email</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap" id="contact-form-wrap" data-reveal>
+            <div class="contact-form-head">
+              <h3>Send a message</h3>
+              <p>Fill this in and it goes straight to my inbox. I will reply to the email you give me.</p>
+            </div>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="cf-name">Your name</label>
+                  <input id="cf-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="cf-name-error" />
+                  <p class="field-error" id="cf-name-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="cf-email">Your email</label>
+                  <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="120" aria-describedby="cf-email-error" />
+                  <p class="field-error" id="cf-email-error" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" rows="5" required minlength="10" maxlength="3000" aria-describedby="cf-message-error"></textarea>
+                <p class="field-error" id="cf-message-error" aria-live="polite"></p>
+              </div>
+              <div class="form-honeypot" aria-hidden="true">
+                <label for="cf-honey">Leave this field empty</label>
+                <input id="cf-honey" name="_honey" type="text" tabindex="-1" autocomplete="off" />
+              </div>
+              <div class="form-actions">
+                <button class="contact-button contact-submit" id="contact-submit" type="submit">
+                  <span class="contact-submit-label">Send message</span>
+                  <span class="contact-button-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </span>
+                </button>
+                <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+              </div>
+              <p class="form-note">
+                The form sends through FormSubmit. The first message needs a one-time activation link, so it can take up to a minute. If it still fails, the status line gives you a direct email link.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a class="brand" href="#top" aria-label="Chaithanya, back to top">
+              C<span class="brand-dot" aria-hidden="true">.</span>
+            </a>
+            <p class="footer-tagline">Full-stack developer building practical web applications with Python, JavaScript, and care for detail.</p>
+          </div>
+
+          <div class="footer-cols">
+            <div class="footer-col">
+              <h3>Explore</h3>
+              <ul>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h3>Elsewhere</h3>
+              <ul id="footer-socials"></ul>
+            </div>
+            <div class="footer-col">
+              <h3>Say hello</h3>
+              <ul>
+                <li>
+                  <a href="mailto:g.s.s.chaithanya@gmail.com" data-profile-link="email"><span data-profile="email">g.s.s.chaithanya@gmail.com</span></a>
+                </li>
+                <li><span class="footer-note">Replies within 2 working days</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="current-year">2026</span> <span data-profile="name">Chaithanya</span>. All rights reserved.</p>
+          <p class="footer-built">Built with Three.js, good coffee, and a lot of curiosity.</p>
+          <a href="#top">
+            Back to top
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- PROJECT DIALOG -->
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-scroll">
+        <div class="dialog-bar">
+          <span class="dialog-counter" id="dialog-counter">01 / 03</span>
+          <button class="dialog-close" id="dialog-close" type="button" aria-label="Close case study">
+            Close
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+
+        <div class="dialog-hero">
+          <img id="dialog-image" src="" alt="" />
+        </div>
+
+        <div class="dialog-body">
+          <div class="dialog-heading">
+            <p class="eyebrow" id="dialog-category"></p>
+            <h2 id="dialog-title"></h2>
+            <p class="dialog-summary" id="dialog-summary"></p>
+          </div>
+
+          <div class="dialog-details">
+            <div class="dialog-section">
+              <h3>The challenge</h3>
+              <p id="dialog-challenge"></p>
+            </div>
+            <div class="dialog-section">
+              <h3>What I did</h3>
+              <p id="dialog-approach"></p>
+            </div>
+            <div class="dialog-section">
+              <h3>The outcome</h3>
+              <p id="dialog-outcome"></p>
+            </div>
+          </div>
+
+          <div class="dialog-facts">
+            <div class="dialog-fact">
+              <span>Role</span>
+              <strong id="dialog-role"></strong>
+            </div>
+            <div class="dialog-fact">
+              <span>Team</span>
+              <strong id="dialog-team"></strong>
+            </div>
+            <div class="dialog-fact dialog-fact--links">
+              <span>Links</span>
+              <div class="dialog-links" id="dialog-links"></div>
+            </div>
+          </div>
+
+          <div class="dialog-section dialog-arch">
+            <h3>Architecture</h3>
+            <ol class="arch-diagram" id="dialog-arch"></ol>
+          </div>
+
+          <div class="dialog-results" id="dialog-metrics"></div>
+
+          <div class="dialog-columns">
+            <div class="dialog-section">
+              <h3>What I built</h3>
+              <ul class="dialog-list" id="dialog-contribution"></ul>
+            </div>
+            <div class="dialog-section">
+              <h3>Key features</h3>
+              <ul class="dialog-list" id="dialog-features"></ul>
+            </div>
+            <div class="dialog-section">
+              <h3>Challenges</h3>
+              <ul class="dialog-list" id="dialog-challenges"></ul>
+            </div>
+            <div class="dialog-section">
+              <h3>Results</h3>
+              <ul class="dialog-list" id="dialog-results-list"></ul>
+            </div>
+          </div>
+
+          <div class="dialog-tags" id="dialog-tags" aria-label="Tools and skills"></div>
+        </div>
+      </div>
+    </dialog>
+
+    <noscript>
+      <style>
+        [data-reveal], .title-inner { opacity: 1 !important; transform: none !important; }
+      </style>
+    </noscript>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
